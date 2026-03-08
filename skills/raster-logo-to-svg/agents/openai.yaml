@@ -1,0 +1,4 @@
+interface:
+  display_name: "Raster Logo to SVG"
+  short_description: "Trace and rebuild raster logos as SVG"
+  default_prompt: "Use $raster-logo-to-svg to convert a raster logo into a checked SVG and document the verification steps."

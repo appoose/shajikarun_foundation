@@ -1,0 +1,8 @@
+.DS_Store
+.env.local
+.venv/
+__pycache__/
+playground/
+research/
+research/interviews/outputs/*/media/
+research/interviews/outputs/*/frames/

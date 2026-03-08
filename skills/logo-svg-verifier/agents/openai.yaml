@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logo SVG Verifier"
+  short_description: "Verify SVG logos against raster references"
+  default_prompt: "Use $logo-svg-verifier to render a candidate SVG, compare it against the raster reference, and save a verification report."
